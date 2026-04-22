@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi 👋, I'm Prashant Kumar
 
-<!--
-**PrashantKumar-0722/PrashantKumar-0722** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer | Java, Spring Boot, React  
+🚀 Building scalable web applications & e-commerce platforms  
+🔥 Passionate about clean code & problem solving  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- Backend: Java, Spring Boot  
+- Frontend: React, JavaScript  
+- Database: MySQL  
+- Tools: Git, GitHub  
+
+---
+
+## 📌 Projects
+
+### 🛒 BazaarMart – E-commerce Web App
+- Full-stack application using Spring Boot, React, MySQL  
+- Features: authentication, cart, order management  
+- Admin panel for product management  
+
+### ♻️ ReCircle-Mart – Marketplace Platform
+- OLX-style platform for buying/selling products  
+- Built with React, Spring Boot  
+- Includes search, filters, and secure APIs  
+
+---
+
+## 📈 Currently
+- Learning advanced backend & system design  
+- Building real-world scalable applications  
+
+---
+
+## 📫 Connect with me
+- LinkedIn: https://linkedin.com/in/prashant-kumar-47b261130  
+- Email: prashantkumar2531@gmail.com
